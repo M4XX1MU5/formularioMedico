@@ -1,0 +1,104 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    background: linear-gradient(to bottom, #1e5799, #428ed6);
+}
+
+.formulario {
+    border: 5px double white;
+    padding:10px;
+    margin: 0px;
+}
+
+h1 {
+    text-align: center;
+}
+
+legend {
+    font-weight: bold;
+    border: 3px double white;
+    border-radius: 5px;
+    background: linear-gradient(to bottom, #428ed6, #1e5799);
+}
+
+fieldset {
+    border: 3px double white;
+    margin-top: 2px;
+    border-radius: 5px;
+    background: linear-gradient(to bottom, #428ed6, #1e5799);}
+
+.campo {
+    display: flex;              /* coloca label e input na mesma linha */
+    align-items: center;        /* alinha verticalmente */
+    margin-bottom: 12px;        /* espaço entre os campos */
+}
+
+.campo label {
+    width: 105px;               /* largura fixa para alinhar os labels */
+    font-weight: bold;
+}
+
+.campo input, select {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.container {
+    display: flex;          /* coloca os dois fieldsets lado a lado */
+}
+
+.container fieldset {
+    flex: 1;                /* cada fieldset ocupa metade da linha */
+}
+
+input[type="submit"], input[type="reset"] {
+    margin-top: 5px;
+    margin-right: 5px;
+    padding: 5px 20px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    border: 1px solid white;
+}
+
+input[type="submit"] {
+    background-color: #28a745;
+}
+
+input[type="reset"] {
+    background-color: red;
+}
+
+input[type="submit"]:hover {
+    background-color: #218838;
+}
+
+input[type="reset"]:hover {
+    background-color: #c82333;
+}
+
+.linha-consulta {
+    display: flex;       /* coloca esquerda e direita lado a lado */
+}
+
+.col-esquerda {
+    flex: 1;             /* define o tanto de espaço que irá ocupar, se for o mesmo valor para todos, então todos irão ocupar o mesmo espaço */
+}
+
+.col-direita {
+    flex: 1;             
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+}
+.col-direita textarea {
+    width: 400px;         /* textarea ocupa toda a coluna */
+    resize: none;    /* impede o redimensionamento do campo */
+    padding: 8px;
+    border: 2px double gray;
+    border-radius: 4px;
+}
